@@ -13,6 +13,9 @@ Windows için SVG tabanlı, profesyonel vektör çizim programlarına alışık 
 - **Yazı tipleri:** Bilgisayardaki tüm yazı tiplerini listeler; .ttf/.otf/.woff dosyası eklenebilir; metni anahatlara dönüştürür
 - **Belgeler:** Çoklu sekme, SVG kaydet/aç, PNG/JPG/WebP/PDF dışa aktarma, kılavuzlar, akıllı kılavuzlar, ızgara, sürüm geçmişi, şablonlar
 
+<img width="1535" height="813" alt="image" src="https://github.com/user-attachments/assets/8afc3a32-72c4-47e8-b4a8-da3b6524dc8e" />
+
+
 ## Kullanım
 
 **Hazır sürüm:** `dist/Turan.html` dosyasını Edge veya Chrome ile açabilirsiniz.
