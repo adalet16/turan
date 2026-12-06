@@ -1,3 +1,4 @@
+<img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/db31bf6e-8efc-4fb7-8549-21e3aaf1c08a" />
 <p align="center"><img src="assets/logo.svg" width="96" alt="Turan logosu"></p>
 
 # Turan — Vektör Çizim Stüdyosu
