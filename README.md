@@ -1,4 +1,6 @@
 <img width="256" height="256" alt="icon" src="https://github.com/user-attachments/assets/db31bf6e-8efc-4fb7-8549-21e3aaf1c08a" />
+
+
 # Turan — Vektör Çizim Stüdyosu
 
 Windows için SVG tabanlı, profesyonel vektör çizim programlarına alışık kullanıcılar için tasarlanmış bir çizim uygulaması. Arayüz tamamen Türkçedir.
