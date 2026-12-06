@@ -1,0 +1,10 @@
+TURAN - Vektör Çizim Stüdyosu (Windows 64-bit)
+
+KURULUM: Kurulum gerekmez.
+1) Bu ZIP dosyasını bir klasöre çıkartın (sağ tık > Tümünü ayıkla).
+2) Turan.exe dosyasına çift tıklayın.
+   Windows "Bilgisayarınız korundu" uyarısı verirse: "Ek bilgi" > "Yine de çalıştır".
+
+İPUCU: Turan.exe'ye sağ tıklayıp "Masaüstüne gönder (kısayol oluştur)" diyebilirsiniz.
+Dosyalar SVG olarak kaydedilir; PNG/JPG dışa aktarılabilir. F11: tam ekran.
+Görüntü İzleme: görseli yerleştirin, seçin, sağ paneldeki "Görüntü İzleme" düğmesine basın.
